@@ -1,0 +1,240 @@
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #6900b5;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    margin: 0;
+}
+
+.logo p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 35px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: yellow;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* About Section */
+
+.about {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    gap: 80px;
+}
+
+.profile {
+    width: 35%;
+    text-align: center;
+}
+
+.profile-circle {
+    width: 250px;
+    height: 250px;
+    background-color: #6900b5;
+    color: white;
+    border-radius: 50%;
+    font-size: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.about-text {
+    width: 65%;
+}
+
+.about-text h1 {
+    color: #6900b5;
+    font-size: 45px;
+}
+
+.about-text h3 {
+    color: #555555;
+}
+
+.about-text p {
+    font-size: 20px;
+    color: #777777;
+    line-height: 1.5;
+}
+
+
+/* Common Section Heading */
+
+section h1 {
+    color: #6900b5;
+    font-size: 40px;
+    margin-left: 50px;
+}
+
+
+/* Skills Section */
+
+#skills {
+    padding: 30px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 20px;
+}
+
+.skill-card {
+    width: 200px;
+    height: 170px;
+    border: 1px solid #aaaaaa;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px gray;
+    text-align: center;
+    padding: 15px;
+}
+
+.skill-card h2 {
+    color: #6900b5;
+    font-size: 35px;
+}
+
+.skill-card h3 {
+    font-size: 18px;
+}
+
+.skill-card p {
+    font-size: 16px;
+}
+
+
+/* Projects Section */
+
+#projects {
+    padding: 30px 50px;
+}
+
+.project {
+    padding: 10px 40px;
+}
+
+.project h2 {
+    font-size: 24px;
+}
+
+.project p {
+    font-size: 18px;
+    margin-left: 25px;
+}
+
+hr {
+    width: 75%;
+    border: 1px solid #dddddd;
+    margin: 25px auto;
+}
+
+
+/* Recommendations Section */
+
+#recommendations {
+    padding: 30px;
+}
+
+.recommendation-container {
+    display: flex;
+    gap: 25px;
+    margin: 30px 50px;
+}
+
+.recommendation {
+    width: 33%;
+    border: 2px solid #cccccc;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+
+/* Recommendation Form */
+
+.recommendation-form {
+    width: 60%;
+    margin: 100px auto 40px;
+}
+
+.recommendation-form h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.recommendation-form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    box-sizing: border-box;
+    border: 1px solid #aaaaaa;
+    font-size: 16px;
+}
+
+.recommendation-form button {
+    display: block;
+    width: 200px;
+    padding: 12px;
+    margin: 40px auto;
+    background-color: white;
+    color: #6900b5;
+    border: 2px solid #6900b5;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+.recommendation-form button:hover {
+    background-color: #6900b5;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* Home Button */
+
+.home-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #6900b5;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 22px;
+}
